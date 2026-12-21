@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seismira — Hakkında &amp; Teknik Mimari</title>
+  <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <!-- Ortak tasarım dosyası -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Üst Menü: Hakkında bağlantısı "active" sınıfı ile vurgulanır -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <span class="brand-text">Seismira</span>
+        <span class="badge" id="nav-version">v0.1.11</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html" class="active">Hakkında</a>
+        <a href="ozellikler.html">Özellikler</a>
+        <a href="senaryolar.html">Senaryolar</a>
+        <a href="indir.html">İndir</a>
+      </nav>
+      <a href="indir.html" class="btn btn-primary btn-sm">İndir</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt Sayfa Başlığı -->
+    <section class="page-header">
+      <div class="container">
+        <div class="pill">Proje Hakkında · GPL-3.0-or-later</div>
+        <div class="page-title-row">
+          <img src="logo.jpeg" alt="Seismira logosu" class="page-logo" />
+          <h1>Seismira Hakkında</h1>
+        </div>
+        <p class="lead">
+          Seismira; deprem dalgalarının yayılımını, yer hareketini, bina hasarını ve tsunami tehlikesini
+          internet bağlantısı olmadan dünya haritası üzerinde görselleştiren açık kaynaklı bir masaüstü simülatörüdür.
+        </p>
+      </div>
+    </section>
+
+    <!-- Proje Amacı ve Sorumluluk Bölümü -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projenin Amacı ve İlkeleri</h2>
+          <p>Uygulama hem eğitim/farkındalık hem de mühendislik ön incelemeleri düşünülerek tasarlanmıştır.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-tag">Eğitim &amp; Farkındalık</div>
+            <h3>Depremin Fiziğini Görünür Kılar</h3>
+            <p>
+              P ve S dalgaları arasındaki hız farkını, erken uyarı süresinin nasıl oluştuğunu ve zemin yapısının
+              (Vs30) şiddeti nasıl değiştirdiğini canlı harita üzerinde gösterir.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Tamamen Çevrimdışı</div>
+            <h3>Hesap, Sunucu ve Takip Yok</h3>
+            <p>
+              Temel dünya haritası, zemin ve nüfus verileri uygulama paketiyle birlikte gelir.
+              Kurulumdan sonra internet olmadan da tüm simülasyonlar çalışır.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Resmi Uyarı</div>
+            <h3>Gerçek Zamanlı Afet Bildirimi Değildir</h3>
+            <p>
+              Seismira geçmiş veya varsayımsal senaryoları canlandıran bir simülatördür.
+              Gerçek depremlerde yalnızca AFAD, Kandilli (KOERI), JMA ve USGS gibi resmi kurumları takip edin.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teknik Mimari Bölümü: Web sitesinin neden bu şekilde kurulduğunu açıklar -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Neyi Neden Kullandık? (Teknik Mimari Özeti)</h2>
+          <p>Kolayca okunup anlatılabilen, internette yayında duran en sade web mimarisi.</p>
+        </div>
+
+        <div class="arch-grid">
+          <article class="card">
+            <div class="card-tag">Backend · server.py</div>
+            <h3>Python Standart Kütüphanesi (<code>http.server</code>)</h3>
+            <p>
+              <strong>Neden?</strong> Flask veya Django gibi harici kütüphane kurmadan (<code>pip</code> yok),
+              tek bir dosyada HTTP sunucusu kurmak için. Yerelde <code>ThreadingHTTPServer</code> ayrı HTML sayfalarını ve
+              <code>/api/info</code> ile <code>/api/scenarios</code> JSON uçlarını sunar.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Frontend · Çok Sayfalı HTML</div>
+            <h3>Saf HTML5 + CSS3 + Vanilla JavaScript</h3>
+            <p>
+              <strong>Neden?</strong> React veya Webpack gibi karmaşık derleme araçları olmadan doğrudan tarayıcıda
+              çalışır. Her konu ayrı <code>.html</code> dosyasındadır; ortak <code>app.js</code> yalnızca gerekli
+              kutuları doldurur.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Veri · JSON API</div>
+            <h3>Tablolar Elle Yazılmaz</h3>
+            <p>
+              <strong>Neden?</strong> Senaryo tablosu ve indirme kartları HTML'e elle yazılmaz: Python
+              <code>scenarios.json</code> dosyasını okuyup JSON üretir, <code>app.js</code> tabloyu bundan
+              üretir. Yeni senaryo eklemek için yalnızca JSON dosyası değişir.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Yayın · GitHub Pages</div>
+            <h3>Alan Adı ve HTTPS</h3>
+            <p>
+              <strong>Neden?</strong> Ücretsizdir, sunucu bakımı istemez ve HTTPS hazır gelir. Pages Python
+              çalıştırmadığı için her gönderimde GitHub Actions, <code>yayinla.py</code> ile iki JSON dosyasını
+              hazır olarak üretip siteyi yayınlar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sayfa Haritası: HTML'i yeni öğrenen birinin yapıyı kolayca açıklaması için özet tablo -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Web Sitesindeki Sayfalar</h2>
+          <p>Her sayfa <code>static/</code> klasöründe tek bir amaca odaklanan sade bir HTML dosyasıdır.</p>
+        </div>
+
+        <div class="table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Dosya / Adres</th>
+                <th>Sayfa Başlığı</th>
+                <th>Ne İşe Yarar?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>/index.html</code></td>
+                <td>Ana Sayfa</td>
+                <td>Kısa tanıtım, uygulama görüntüsü ve diğer sayfalara geçiş kartları.</td>
+              </tr>
+              <tr>
+                <td><code>/hakkinda.html</code></td>
+                <td>Hakkında</td>
+                <td>Proje amacı, eğitim uyarısı ve web sitesinin teknik mimari özeti.</td>
+              </tr>
+              <tr>
+                <td><code>/ozellikler.html</code></td>
+                <td>Özellikler</td>
+                <td>6 bilimsel model kartı ve uygulamadan gerçek ekran görüntüleri.</td>
+              </tr>
+              <tr>
+                <td><code>/senaryolar.html</code></td>
+                <td>Senaryolar</td>
+                <td><code>/api/scenarios</code> üzerinden gelen 12 hazır doğrulama depremi tablosu.</td>
+              </tr>
+              <tr>
+                <td><code>/indir.html</code></td>
+                <td>İndir</td>
+                <td><code>/api/info</code> ile listelenen indirme paketleri ve kurulum notları.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
+      </div>
+      <div>
+        <a href="index.html">Ana Sayfa</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira/releases/latest" target="_blank" rel="noopener">Tüm Sürümler</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ortak JavaScript -->
+  <script src="app.js"></script>
+</body>
+
+</html>

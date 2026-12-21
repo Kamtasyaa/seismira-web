@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seismira — 12 Hazır Doğrulama Senaryosu</title>
+  <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <!-- Ortak tasarım dosyası -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Üst Menü: Senaryolar bağlantısı "active" sınıfı ile vurgulanır -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <span class="brand-text">Seismira</span>
+        <span class="badge" id="nav-version">v0.1.11</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="ozellikler.html">Özellikler</a>
+        <a href="senaryolar.html" class="active">Senaryolar</a>
+        <a href="indir.html">İndir</a>
+      </nav>
+      <a href="indir.html" class="btn btn-primary btn-sm">İndir</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt Sayfa Başlığı -->
+    <section class="page-header">
+      <div class="container">
+        <div class="pill">Gerçek Depremlerle Doğrulama</div>
+        <h1>12 Hazır Doğrulama Senaryosu</h1>
+        <p class="lead">
+          Bu tablodaki satırlar HTML içine elle yazılmamıştır; Python'ın ürettiği
+          <code>api/scenarios</code> adresinden, sitenin <code>veri/scenarios.json</code>
+          dosyası (uygulamanın kendi senaryo dosyasının kopyası) okunarak doldurulur.
+        </p>
+      </div>
+    </section>
+
+    <!-- Senaryolar Tablosu Bölümü -->
+    <section class="section">
+      <div class="container">
+        <div class="table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Deprem</th>
+                <th>Bölge</th>
+                <th>Büyüklük (Mw)</th>
+                <th>Derinlik</th>
+                <th>Tektonik Ortam</th>
+                <th>USGS Kodu</th>
+              </tr>
+            </thead>
+            <!-- Bu tbody başlangıçta "Yükleniyor" yazar; app.js sunucudan veriyi alıp satırları buraya ekler -->
+            <tbody id="scenarios-tbody">
+              <tr>
+                <td colspan="6" class="empty-cell">Senaryolar yükleniyor...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
+      </div>
+      <div>
+        <a href="hakkinda.html">Hakkında</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira/releases/latest" target="_blank" rel="noopener">Tüm Sürümler</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ortak JavaScript: Sayfa açıldığında /api/scenarios verisini çekip tabloyu doldurur -->
+  <script src="app.js"></script>
+</body>
+
+</html>

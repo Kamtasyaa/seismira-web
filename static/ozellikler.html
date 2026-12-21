@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seismira — Özellikler ve Ekran Görüntüleri</title>
+  <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <!-- Ortak tasarım dosyası -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Üst Menü: Özellikler bağlantısı "active" sınıfı ile vurgulanır -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <span class="brand-text">Seismira</span>
+        <span class="badge" id="nav-version">v0.1.11</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="ozellikler.html" class="active">Özellikler</a>
+        <a href="senaryolar.html">Senaryolar</a>
+        <a href="indir.html">İndir</a>
+      </nav>
+      <a href="indir.html" class="btn btn-primary btn-sm">İndir</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Alt Sayfa Başlığı -->
+    <section class="page-header">
+      <div class="container">
+        <div class="pill">Bilimsel Altyapı · 60 FPS Masaüstü Deneyimi</div>
+        <h1>Özellikler ve Uygulamadan Görüntüler</h1>
+        <p class="lead">
+          Kullanımı sade, bilimsel altyapısı yayımlanmış kaynaklara ve birim testlerine dayalı simülasyon modülleri.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bilimsel Özellikler Bölümü: 6 adet tanıtım kartı -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Neden Seismira?</h2>
+          <p>Depremin kaynağından yapısal hasara ve tsunamiye kadar tüm zincir tek uygulamada toplanır.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-tag">Kaynak &amp; Yer Hareketi</div>
+            <h3>Sonlu Fay ve NGA-West2 Modelleri</h3>
+            <p>
+              Tek düzlem veya 31 parçaya kadar çok parçalı fay izi. Sığ kabukta ASK14, BSSA14, CB14, CY14
+              ve Akkar vd. (2014); dalma-batmada Parker vd. (2020), ak135 seyahat süreleri ve USGS Vs30 zemin haritası.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Şiddet &amp; Erken Uyarı</div>
+            <h3>Canlı P/S Dalgaları ve JMA Shindo</h3>
+            <p>
+              Midorikawa vd. (1999) ile PGV'den JMA Shindo (0–7) veya MMI (Worden vd. 2012) şiddeti.
+              Güçlü sarsıntı beklenen il/eyalet sınırlarında erken uyarı vurgusu ve ±1σ belirsizlik.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Etkiler &amp; Altyapı</div>
+            <h3>Hasar, Zemin Yenilmesi ve Yollar</h3>
+            <p>
+              Türkiye/Avrupa için ESRM20, dünya için GEM bina hasar modelleri. Sıvılaşma, heyelan,
+              kritik tesisler (hastane, köprü, baraj) ve deprem sonrası hastaneye erişim süresi analizi.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Tsunami</div>
+            <h3>Taban Deformasyonu ve Kıyı Uyarısı</h3>
+            <p>
+              Okada (1985) deniz tabanı deformasyonu, fast-marching varış süreleri ve
+              Akdeniz/Marmara için NEAMTWS, okyanuslar için JMA tsunami uyarı kategorileri.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Mühendislik</div>
+            <h3>TBDY-2018 ve ESHM20 Araçları</h3>
+            <p>
+              %5 sönümlü tepki spektrumu, TBDY-2018 yatay elastik tasarım spektrumu karşılaştırması,
+              ETABS/SAP2000 için yapay ivme kaydı (.txt), ESHM20 tehlike haritası ve GeoTIFF/CSV/GeoJSON çıktı.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">İnternetsiz &amp; Hafif</div>
+            <h3>Sıradan Dizüstünde 60 FPS</h3>
+            <p>
+              Rust + egui + wgpu ile dahili Intel grafiklerde bile akıcı çalışır.
+              Temel veri paketi uygulamayla gelir; hesap, sunucu veya takip yoktur.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ekran Görüntüleri Bölümü: static/images/ klasöründeki gerçek uygulama görüntüleri -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Uygulamadan Görüntüler</h2>
+          <p>Uygulamanın kendisinden alınmış gerçek ekran görüntüleri.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/kahramanmaras.png" alt="2023 Kahramanmaraş Mw 7,8 ekran görüntüsü" />
+            <figcaption>
+              <strong>2023 Kahramanmaraş (Mw 7,8):</strong> Shindo kutuları, il vurgusu, heyelan karesi ve bildirim
+              akışı.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/tohoku-tsunami.png" alt="2011 Tohoku Mw 9,1 tsunami ekran görüntüsü" />
+            <figcaption>
+              <strong>2011 Tōhoku (Mw 9,1):</strong> JMA kategorileriyle renklenen kıyı şeridi ve tsunami varış
+              bildirimleri.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
+      </div>
+      <div>
+        <a href="hakkinda.html">Hakkında</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira/releases/latest" target="_blank" rel="noopener">Tüm Sürümler</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ortak JavaScript -->
+  <script src="app.js"></script>
+</body>
+
+</html>

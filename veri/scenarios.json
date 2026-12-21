@@ -1,0 +1,579 @@
+{
+ "version": 1,
+ "scenarios": [
+  {
+   "id": "kahramanmaras2023",
+   "usgs_id": "us6000jllz",
+   "setting": "crust",
+   "lon": 37.0143,
+   "lat": 37.2256,
+   "depth_km": 10,
+   "mw": 7.8,
+   "strike": 224.5,
+   "dip": 89.2,
+   "rake": -1.3,
+   "hypo_along": 0.574,
+   "hypo_down": 0.6,
+   "length_km": 268.0,
+   "width_km": 15.0,
+   "time": 1675646254342,
+   "source": {
+    "event": "USGS ComCat us6000jllz, Mww düğüm düzlemi 228/89/-1",
+    "rupture": "USGS ShakeMap (us v19) rupture.json: Source: Wald Finite Fault Model (surface trace, FF model, known faults)Event ID: us6000jllzModel created: 2023-02-09 19:17 MST",
+    "dip_from": "Mww",
+    "skipped_quads": 0,
+    "trace": "15 parça, 285 km (1 kuad uç uca, 1 kol/dallanma kuadı atlandı)"
+   },
+   "trace": [
+    [
+     38.435,
+     38.056
+    ],
+    [
+     38.273,
+     38.036
+    ],
+    [
+     38.076,
+     37.95
+    ],
+    [
+     37.761,
+     37.87
+    ],
+    [
+     37.59,
+     37.738
+    ],
+    [
+     37.438,
+     37.63
+    ],
+    [
+     37.242,
+     37.537
+    ],
+    [
+     37.108,
+     37.501
+    ],
+    [
+     36.912,
+     37.4
+    ],
+    [
+     36.646,
+     37.086
+    ],
+    [
+     36.561,
+     36.874
+    ],
+    [
+     36.453,
+     36.679
+    ],
+    [
+     36.422,
+     36.671
+    ],
+    [
+     36.394,
+     36.612
+    ],
+    [
+     36.389,
+     36.547
+    ],
+    [
+     36.273,
+     36.369
+    ]
+   ]
+  },
+  {
+   "id": "izmit1999",
+   "usgs_id": "usp0009d4z",
+   "setting": "crust",
+   "lon": 29.864,
+   "lat": 40.748,
+   "depth_km": 17,
+   "mw": 7.6,
+   "strike": 86.7,
+   "dip": 81.0,
+   "rake": 163.0,
+   "hypo_along": 0.313,
+   "hypo_down": 0.85,
+   "length_km": 142.0,
+   "width_km": 20.0,
+   "time": 934848099130,
+   "source": {
+    "event": "USGS ComCat usp0009d4z, Mww düğüm düzlemi 85/81/163",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: SOURCE: Barka, A., H. S. Akyüz, E. Altunel, G. Sunal, Z. Çakir, A. Dikbas, B. Yerli, R. Armijo, B. Meyer, J. B. d. Chabalier, T. Rockwell, J. R. Dolan, R. Hartleb, T. Dawson, S. Christofferson, A. Tucker, T. Fumal, R. Langridge, H. Stenner, W. Lettis, J. Bachhuber, and W. Page (2002). The Surface Rupture and Slip Distribution of the 17 August 1999 Izmit Earthquake (M 7.4), North Anatolian Fault, Bull. Seism. Soc. Am. 92, 43-60.",
+    "dip_from": "Mww",
+    "skipped_quads": 0,
+    "trace": "15 parça, 150 km (7 kuad uç uca, 0 kol/dallanma kuadı atlandı)"
+   },
+   "trace": [
+    [
+     29.3376,
+     40.7099
+    ],
+    [
+     29.5153,
+     40.7273
+    ],
+    [
+     29.6115,
+     40.7051
+    ],
+    [
+     29.8752,
+     40.749
+    ],
+    [
+     29.8866,
+     40.7258
+    ],
+    [
+     30.1113,
+     40.7234
+    ],
+    [
+     30.1927,
+     40.7343
+    ],
+    [
+     30.3049,
+     40.7121
+    ],
+    [
+     30.4654,
+     40.7108
+    ],
+    [
+     30.5651,
+     40.7074
+    ],
+    [
+     30.5766,
+     40.7162
+    ],
+    [
+     30.6373,
+     40.7007
+    ],
+    [
+     30.729,
+     40.6995
+    ],
+    [
+     30.9366,
+     40.7965
+    ],
+    [
+     30.9469,
+     40.802
+    ],
+    [
+     31.018,
+     40.845
+    ]
+   ]
+  },
+  {
+   "id": "kumamoto2016",
+   "usgs_id": "us20005iis",
+   "setting": "crust",
+   "lon": 130.7543,
+   "lat": 32.7906,
+   "depth_km": 10,
+   "mw": 7.0,
+   "strike": 235.3,
+   "dip": 71.5,
+   "rake": -151.0,
+   "hypo_along": 1.0,
+   "hypo_down": 0.704,
+   "length_km": 26.0,
+   "width_km": 14.0,
+   "time": 1460737506220,
+   "source": {
+    "event": "USGS ComCat us20005iis, Mww düğüm düzlemi 224/66/-151",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Combination of NIED GPS & Seismic Models. 4.18.2016",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "ridgecrest2019",
+   "usgs_id": "ci38457511",
+   "setting": "crust",
+   "lon": -117.5993,
+   "lat": 35.7695,
+   "depth_km": 8,
+   "mw": 7.1,
+   "strike": 320.5,
+   "dip": 83.9,
+   "rake": -171.3,
+   "hypo_along": 0.603,
+   "hypo_down": 0.533,
+   "length_km": 50.0,
+   "width_km": 15.0,
+   "time": 1562383193040,
+   "source": {
+    "event": "USGS ComCat ci38457511, Mww düğüm düzlemi 321/84/-171",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: ARIA Coseismic Interferogram from ALOS-2",
+    "dip_from": "Mww",
+    "skipped_quads": 0,
+    "trace": "25 parça, 51 km (7 kuad uç uca, 4 kol/dallanma kuadı atlandı)"
+   },
+   "trace": [
+    [
+     -117.3708,
+     35.5742
+    ],
+    [
+     -117.3981,
+     35.5928
+    ],
+    [
+     -117.414,
+     35.6087
+    ],
+    [
+     -117.4332,
+     35.6267
+    ],
+    [
+     -117.4477,
+     35.6352
+    ],
+    [
+     -117.4588,
+     35.6381
+    ],
+    [
+     -117.4769,
+     35.6471
+    ],
+    [
+     -117.514,
+     35.6737
+    ],
+    [
+     -117.5368,
+     35.6881
+    ],
+    [
+     -117.5526,
+     35.6993
+    ],
+    [
+     -117.5673,
+     35.7161
+    ],
+    [
+     -117.5809,
+     35.7331
+    ],
+    [
+     -117.5936,
+     35.751
+    ],
+    [
+     -117.6004,
+     35.7646
+    ],
+    [
+     -117.6041,
+     35.7752
+    ],
+    [
+     -117.6091,
+     35.7835
+    ],
+    [
+     -117.6148,
+     35.7933
+    ],
+    [
+     -117.6187,
+     35.8056
+    ],
+    [
+     -117.6244,
+     35.8154
+    ],
+    [
+     -117.6416,
+     35.8322
+    ],
+    [
+     -117.6733,
+     35.8556
+    ],
+    [
+     -117.6844,
+     35.8669
+    ],
+    [
+     -117.6991,
+     35.878
+    ],
+    [
+     -117.7088,
+     35.8849
+    ],
+    [
+     -117.7196,
+     35.8987
+    ],
+    [
+     -117.7361,
+     35.9077
+    ]
+   ]
+  },
+  {
+   "id": "tohoku2011",
+   "usgs_id": "official20110311054624120_30",
+   "setting": "interface",
+   "lon": 142.373,
+   "lat": 38.297,
+   "depth_km": 29,
+   "mw": 9.1,
+   "strike": 194.2,
+   "dip": 12.1,
+   "rake": 78.0,
+   "hypo_along": 0.459,
+   "hypo_down": 0.475,
+   "length_km": 435.0,
+   "width_km": 191.0,
+   "time": 1299822384120,
+   "source": {
+    "event": "USGS ComCat official20110311054624120_30, Mww düğüm düzlemi 192/8/78",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Suzuki, W., Aoi, S., Sekiguchi, H., and Kunugi, T. (2011): Rupture process of the 2011 Tohoku-Oki mega-thrust earthquake (M9.0) inverted from strong-motion data. Geophysical Research Letters 38, doi:10.1029/2011GL049136, L00G16, October 2011.http://dx.doi.org/10.1029/2011GL049136",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "noto2024",
+   "usgs_id": "us6000m0xl",
+   "setting": "crust",
+   "lon": 137.271,
+   "lat": 37.4874,
+   "depth_km": 10,
+   "mw": 7.5,
+   "strike": 49.2,
+   "dip": 38.1,
+   "rake": 102.5,
+   "hypo_along": 0.524,
+   "hypo_down": 0.563,
+   "length_km": 130.0,
+   "width_km": 29.0,
+   "time": 1704093009476,
+   "source": {
+    "event": "USGS ComCat us6000m0xl, Mww düğüm düzlemi 49/41/102",
+    "rupture": "USGS ShakeMap (us v10) rupture.json: Source: USGS NEIC Rapid Finite Fault - Modified by D.WaldEvent ID: 6000m0xlModel created: 2024-01-01 10:14 MST",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "maule2010",
+   "usgs_id": "official20100227063411530_30",
+   "setting": "interface",
+   "lon": -72.898,
+   "lat": -36.122,
+   "depth_km": 22.9,
+   "mw": 8.8,
+   "strike": 15.5,
+   "dip": 17.2,
+   "rake": 108.0,
+   "hypo_along": 0.445,
+   "hypo_down": 0.405,
+   "length_km": 518.0,
+   "width_km": 167.0,
+   "time": 1267252451530,
+   "source": {
+    "event": "USGS ComCat official20100227063411530_30, Mww düğüm düzlemi 17/13/108",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Source: Hayes, G. (2011b) (cut). USGS NEIC",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "puebla2017",
+   "usgs_id": "us2000ar20",
+   "setting": "intraslab",
+   "lon": -98.4887,
+   "lat": 18.5499,
+   "depth_km": 48,
+   "mw": 7.1,
+   "strike": 109.4,
+   "dip": 44.0,
+   "rake": -97.5,
+   "hypo_along": 0.279,
+   "hypo_down": 0.176,
+   "length_km": 23.0,
+   "width_km": 16.0,
+   "time": 1505844878090,
+   "source": {
+    "event": "USGS ComCat us2000ar20, Mww düğüm düzlemi 108/47/-98",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Gavin Hayes teleseismic model V2 9.22.17 5 pm MST",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "elazig2020",
+   "usgs_id": "us60007ewc",
+   "setting": "crust",
+   "lon": 39.0609,
+   "lat": 38.4312,
+   "depth_km": 10,
+   "mw": 6.7,
+   "strike": 240.0,
+   "dip": 67.0,
+   "rake": -12.3,
+   "hypo_along": 0.269,
+   "hypo_down": 0.792,
+   "length_km": 37.0,
+   "width_km": 10.0,
+   "time": 1579888514147,
+   "source": {
+    "event": "USGS ComCat us60007ewc, Mww düğüm düzlemi 245/80/-12",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Barnhart geodetic model",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "samos2020",
+   "usgs_id": "us7000c7y0",
+   "setting": "crust",
+   "lon": 26.7838,
+   "lat": 37.8973,
+   "depth_km": 21,
+   "mw": 7.0,
+   "strike": 93.0,
+   "dip": 54.6,
+   "rake": -91.3,
+   "hypo_along": 0.824,
+   "hypo_down": 0.5,
+   "length_km": 22.0,
+   "width_km": 15.0,
+   "time": 1604058687348,
+   "source": {
+    "event": "USGS ComCat us7000c7y0, Mww düğüm düzlemi 93/61/-91",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Goldberg fault 1 1 pm",
+    "dip_from": "ShakeMap kuadı",
+    "skipped_quads": 0,
+    "trace": "tek düzlem (tek parça)"
+   }
+  },
+  {
+   "id": "duzce1999",
+   "usgs_id": "usp0009hev",
+   "setting": "crust",
+   "lon": 31.161,
+   "lat": 40.758,
+   "depth_km": 10,
+   "mw": 7.2,
+   "strike": 266.5,
+   "dip": 73.0,
+   "rake": -156.0,
+   "hypo_along": 0.56,
+   "hypo_down": 0.333,
+   "length_km": 40.0,
+   "width_km": 31.0,
+   "time": 942425839550,
+   "source": {
+    "event": "USGS ComCat usp0009hev, Mww düğüm düzlemi 266/73/-156",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: SOURCE: Barka, A., H. S. Akyüz, E. Altunel, G. Sunal, Z. Çakir, A. Dikbas, B. Yerli, R. Armijo, B. Meyer, J. B. d. Chabalier, T. Rockwell, J. R. Dolan, R. Hartleb, T. Dawson, S. Christofferson, A. Tucker, T. Fumal, R. Langridge, H. Stenner, W. Lettis, J. Bachhuber, and W. Page (2002). The Surface Rupture and Slip Distribution of the 17 August 1999 Izmit Earthquake (M 7.4), North Anatolian Fault, Bull. Seism. Soc. Am. 92, 43-60 (modified by D.García to include surface rupture observations).",
+    "dip_from": "Mww",
+    "skipped_quads": 0,
+    "trace": "6 parça, 41 km (4 kuad uç uca, 0 kol/dallanma kuadı atlandı)"
+   },
+   "trace": [
+    [
+     31.4253,
+     40.7816
+    ],
+    [
+     31.3085,
+     40.7972
+    ],
+    [
+     31.077,
+     40.7731
+    ],
+    [
+     31.0633,
+     40.7687
+    ],
+    [
+     31.0266,
+     40.782
+    ],
+    [
+     31.0037,
+     40.7798
+    ],
+    [
+     30.951,
+     40.7666
+    ]
+   ]
+  },
+  {
+   "id": "kobe1995",
+   "usgs_id": "usp0006rew",
+   "setting": "crust",
+   "lon": 135.018,
+   "lat": 34.583,
+   "depth_km": 21.9,
+   "mw": 6.9,
+   "strike": 52.5,
+   "dip": 89.0,
+   "rake": -153.0,
+   "hypo_along": 0.331,
+   "hypo_down": 1.0,
+   "length_km": 59.0,
+   "width_km": 20.0,
+   "time": 790289212120,
+   "source": {
+    "event": "USGS ComCat usp0006rew, Mww düğüm düzlemi 50/89/-153",
+    "rupture": "USGS ShakeMap (atlas v1) rupture.json: Wald, D. J. (1996). Slip history of the 1995 Kobe, Japan, earthquake determined from strong motion, teleseismic, and geodetic data, J. Phys. Earth 44, 489-503.",
+    "dip_from": "Mww",
+    "skipped_quads": 0,
+    "trace": "3 parça, 62 km (2 kuad uç uca, 0 kol/dallanma kuadı atlandı)"
+   },
+   "trace": [
+    [
+     134.8433,
+     34.4831
+    ],
+    [
+     134.9941,
+     34.6087
+    ],
+    [
+     135.0134,
+     34.5897
+    ],
+    [
+     135.3516,
+     34.8077
+    ]
+   ]
+  }
+ ]
+}

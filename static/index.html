@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seismira — Ana Sayfa | Bilimsel Deprem Simülatörü</title>
+  <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <!-- Ortak tasarım dosyası (tüm sayfalarda aynı style.css kullanılır) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Üst Menü: Tüm sayfalarda aynıdır, diğer .html sayfalarına geçiş sağlar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <span class="brand-text">Seismira</span>
+        <!-- Sürüm numarası app.js tarafından sunucudan alınıp güncellenir -->
+        <span class="badge" id="nav-version">v0.1.11</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="ozellikler.html">Özellikler</a>
+        <a href="senaryolar.html">Senaryolar</a>
+        <a href="indir.html">İndir</a>
+      </nav>
+      <a href="indir.html" class="btn btn-primary btn-sm">İndir</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Ana Tanıtım (Hero) Bölümü: Sol tarafta özet metin, sağ tarafta simülasyon animasyonu -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill">Açık Kaynak · GPL-3.0-or-later · İnternetsiz Çalışır</div>
+          <h1>Dünya Haritası Üzerinde Bilimsel Deprem Simülatörü</h1>
+          <p class="lead">
+            Haritada istediğiniz noktaya tıklayın ya da 12 gerçek doğrulama depreminden birini seçin;
+            P ve S dalgalarının yayılımını, erken uyarı bildirimlerini, JMA Shindo şiddetini,
+            zemin yenilmesini, bina hasarını ve tsunami tehlikesini canlı izleyin.
+          </p>
+          <div class="hero-actions">
+            <a href="indir.html" class="btn btn-primary"><span>Ücretsiz İndir (<span id="hero-version">v0.1.11</span>)</span></a>
+            <a href="ozellikler.html" class="btn btn-secondary">Özellikleri İncele</a>
+            <a href="https://github.com/Kamtasyaa/seismira" target="_blank" rel="noopener"
+              class="btn btn-secondary">GitHub Deposu ↗</a>
+          </div>
+          <div class="notice-bar">
+            <strong>Eğitim Uyarısı:</strong> Seismira bir eğitim ve farkındalık simülatörüdür.
+            Gerçek deprem bilgisi için AFAD, Kandilli (KOERI), JMA veya USGS gibi resmi kurumları takip edin.
+          </div>
+        </div>
+
+        <!-- Sağ Kutu: Uygulamadan alınmış ekran görüntüsü (static/images/kahramanmaras.webp) -->
+        <div class="hero-media">
+          <div class="media-frame">
+            <img src="images/kahramanmaras.webp" width="1280" height="664"
+              alt="2023 Kahramanmaraş Mw 7,8 simülasyonu: Shindo kutuları ve il vurgusu" />
+            <div class="media-caption">
+              2023 Kahramanmaraş (Mw 7,8) simülasyonu — şehir Shindo kutuları, il vurgusu ve bildirim akışı
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Site Sayfaları Bölümü: Ziyaretçiyi diğer ayrı .html sayfalarına yönlendiren kartlar -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Site Bölümleri</h2>
+          <p>Seismira hakkında her başlık ayrı bir sayfada sade biçimde sunulur.</p>
+        </div>
+
+        <div class="cards-grid">
+          <a href="hakkinda.html" class="card card-link">
+            <div class="card-tag">hakkinda.html</div>
+            <h3>Proje Hakkında &amp; Mimari</h3>
+            <p>
+              Seismira'nın amacı, eğitim uyarısı, açık kaynak lisansı ve bu web sitesinin teknik altyapısı.
+            </p>
+            <span class="card-link-cta">Sayfaya Git →</span>
+          </a>
+
+          <a href="ozellikler.html" class="card card-link">
+            <div class="card-tag">ozellikler.html</div>
+            <h3>Bilimsel Özellikler &amp; Görseller</h3>
+            <p>
+              NGA-West2 yer hareketi modelleri, P/S dalgası animasyonu, tsunami uyarısı ve ekran görüntüleri.
+            </p>
+            <span class="card-link-cta">Sayfaya Git →</span>
+          </a>
+
+          <a href="senaryolar.html" class="card card-link">
+            <div class="card-tag">senaryolar.html</div>
+            <h3>12 Hazır Doğrulama Senaryosu</h3>
+            <p>
+              Kahramanmaraş, İzmit, Tōhoku ve diğer gerçek depremlerin sunucudan JSON olarak gelen listesi.
+            </p>
+            <span class="card-link-cta">Sayfaya Git →</span>
+          </a>
+
+          <a href="indir.html" class="card card-link">
+            <div class="card-tag">indir.html</div>
+            <h3>İndirme &amp; Kurulum Notları</h3>
+            <p>
+              Windows, Linux ve macOS indirme bağlantıları ile imzasız derleme ve derleme talimatları.
+            </p>
+            <span class="card-link-cta">Sayfaya Git →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer): Tüm sayfalarda ortaktır -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
+      </div>
+      <div>
+        <a href="hakkinda.html">Hakkında</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://github.com/Kamtasyaa/seismira/releases/latest" target="_blank" rel="noopener">Tüm Sürümler</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ortak JavaScript: Sunucudan sürüm bilgisini alıp üst menüye yazar -->
+  <script src="app.js"></script>
+</body>
+
+</html>

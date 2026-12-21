@@ -1,0 +1,5 @@
+__pycache__/
+_site/
+# yalnızca yerelde kalan notlar
+NOTLAR.md
+GEMINI.md
