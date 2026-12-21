@@ -6,8 +6,8 @@
   --text: #eceef2;
   --muted: #a1a8b5;
   --accent: #f59e0b;
-  --accent-strong: #ea580c;
-  --accent-hover: #c2410c;
+  --accent-strong: #c2410c;
+  --accent-hover: #9a3412;
   --accent-soft: rgba(245, 158, 11, 0.14);
   --accent-border: rgba(245, 158, 11, 0.36);
   --warn-bg: rgba(234, 88, 12, 0.12);
@@ -447,7 +447,7 @@ code, pre {
   gap: 12px;
 }
 
-.dl-card h3 {
+.dl-card h2 {
   margin: 0 0 4px;
   font-size: 1.05rem;
 }
@@ -477,8 +477,9 @@ code, pre {
   padding: 18px;
 }
 
-.note-card h4 {
+.note-card h2 {
   margin: 0 0 8px;
+  font-size: 1rem;
 }
 
 .note-card p {
@@ -531,6 +532,29 @@ code, pre {
 @media (max-width: 960px) {
   .hero-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* app.js'in sonradan doldurduğu kutuların yeri baştan ayrılır;
+   böylece veri gelince sayfanın altı aşağı zıplamaz */
+#download-grid {
+  min-height: 235px;
+  align-content: start;
+}
+
+#scenarios-card {
+  min-height: 650px;
+}
+
+@media (max-width: 1087px) {
+  #download-grid {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 555px) {
+  #download-grid {
+    min-height: 880px;
   }
 }
 

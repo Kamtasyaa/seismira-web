@@ -5,6 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Seismira — Ana Sayfa | Bilimsel Deprem Simülatörü</title>
+  <!-- Arama sonuçlarında görünen açıklama ve sayfanın asıl adresi -->
+  <meta name="description" content="Seismira: dünya haritası üzerinde P ve S dalgalarını, erken uyarıyı, JMA Shindo şiddetini, bina hasarını ve tsunamiyi canlandıran ücretsiz, açık kaynak deprem simülatörü." />
+  <link rel="canonical" href="https://kamtasyaa.github.io/seismira-web/" />
+  <!-- Bağlantı paylaşılınca çıkan önizleme (WhatsApp, X, Discord...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Seismira" />
+  <meta property="og:title" content="Seismira — Ana Sayfa | Bilimsel Deprem Simülatörü" />
+  <meta property="og:description" content="Seismira: dünya haritası üzerinde P ve S dalgalarını, erken uyarıyı, JMA Shindo şiddetini, bina hasarını ve tsunamiyi canlandıran ücretsiz, açık kaynak deprem simülatörü." />
+  <meta property="og:url" content="https://kamtasyaa.github.io/seismira-web/" />
+  <meta property="og:image" content="https://kamtasyaa.github.io/seismira-web/images/paylasim.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="623" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
   <!-- Ortak tasarım dosyası (tüm sayfalarda aynı style.css kullanılır) -->
@@ -16,7 +30,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <img src="logo.webp" width="34" height="34" alt="Seismira logosu" class="brand-logo" />
         <span class="brand-text">Seismira</span>
         <!-- Sürüm numarası app.js tarafından sunucudan alınıp güncellenir -->
         <span class="badge" id="nav-version">v0.1.11</span>
@@ -56,10 +70,13 @@
           </div>
         </div>
 
-        <!-- Sağ Kutu: Uygulamadan alınmış ekran görüntüsü (static/images/kahramanmaras.webp) -->
+        <!-- Sağ Kutu: Uygulamadan alınmış ekran görüntüsü (static/images/kahramanmaras-*.webp).
+             srcset: tarayıcı ekrana göre küçük (640) ya da büyük (1280) dosyayı seçer -->
         <div class="hero-media">
           <div class="media-frame">
-            <img src="images/kahramanmaras.webp" width="1280" height="664"
+            <img src="images/kahramanmaras-1280.webp"
+              srcset="images/kahramanmaras-640.webp 640w, images/kahramanmaras-1280.webp 1280w"
+              sizes="(max-width: 960px) calc(100vw - 42px), 530px" width="1280" height="664" fetchpriority="high"
               alt="2023 Kahramanmaraş Mw 7,8 simülasyonu: Shindo kutuları ve il vurgusu" />
             <div class="media-caption">
               2023 Kahramanmaraş (Mw 7,8) simülasyonu — şehir Shindo kutuları, il vurgusu ve bildirim akışı
@@ -122,7 +139,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <img src="logo.webp" width="24" height="24" alt="" class="footer-logo" />
         <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
       </div>
       <div>

@@ -28,6 +28,6 @@ Tarayıcıda `http://127.0.0.1:8080` adresini açın. Farklı port için: `PORT=
 - `static/indir.html`: `/api/info` ucundan gelen indirme kartları ve kurulum notları.
 - `static/style.css`: Koyu grafit + kehribar/turuncu tema.
 - `static/app.js`: `fetch()` ile iki API ucundan veri çekip yalnızca ilgili sayfadaki kutuları dolduran JavaScript.
-- `static/images/`: Uygulamadan alınmış ekran görüntüleri.
-- `static/favicon.ico`, `static/logo.jpeg`: Site ikonu ve logo.
+- `static/images/`: Uygulamadan alınmış ekran görüntüleri (640 ve 1280 piksel WebP) ve bağlantı önizleme görseli (`paylasim.jpg`).
+- `static/favicon.ico`, `static/logo.webp`: Site ikonu ve logo.
 - `logo-kaynak.jpg`: Logonun büyük boyutlu kaynak görseli (sitede yayımlanmaz).

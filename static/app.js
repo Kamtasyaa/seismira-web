@@ -53,7 +53,7 @@ async function loadProjectInfo() {
       cardsHtml += `
         <article class="dl-card">
           <div>
-            <h3>${item.platform}</h3>
+            <h2>${item.platform}</h2>
             <div class="dl-file">${item.file}</div>
             <p class="dl-meta">${item.size} · ${item.note}</p>
           </div>

@@ -5,6 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Seismira — İndir ve Kurulum Notları</title>
+  <!-- Arama sonuçlarında görünen açıklama ve sayfanın asıl adresi -->
+  <meta name="description" content="Seismira deprem simülatörünü Windows, Linux ve macOS için ücretsiz indirin. Kurulum notları ve kaynaktan derleme adımları." />
+  <link rel="canonical" href="https://kamtasyaa.github.io/seismira-web/indir.html" />
+  <!-- Bağlantı paylaşılınca çıkan önizleme (WhatsApp, X, Discord...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Seismira" />
+  <meta property="og:title" content="Seismira — İndir ve Kurulum Notları" />
+  <meta property="og:description" content="Seismira deprem simülatörünü Windows, Linux ve macOS için ücretsiz indirin. Kurulum notları ve kaynaktan derleme adımları." />
+  <meta property="og:url" content="https://kamtasyaa.github.io/seismira-web/indir.html" />
+  <meta property="og:image" content="https://kamtasyaa.github.io/seismira-web/images/paylasim.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="623" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
   <!-- Ortak tasarım dosyası -->
@@ -16,7 +30,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <img src="logo.webp" width="34" height="34" alt="Seismira logosu" class="brand-logo" />
         <span class="brand-text">Seismira</span>
         <span class="badge" id="nav-version">v0.1.11</span>
       </a>
@@ -57,7 +71,7 @@
         <!-- Kurulum ve Kaynaktan Derleme Notları -->
         <div class="install-notes">
           <div class="note-card">
-            <h4>İmzasız Derleme Uyarısı (KURULUM.txt)</h4>
+            <h2>İmzasız Derleme Uyarısı (KURULUM.txt)</h2>
             <p>
               Açık kaynaklı ve ücretsiz bir proje olduğu için ücretli kod imzalama sertifikası yoktur:
               <strong>Windows</strong>'ta <em>"Ek bilgi → Yine de çalıştır"</em>,
@@ -67,7 +81,7 @@
           </div>
 
           <div class="note-card">
-            <h4>Yol Ağı Eki &amp; Kaynaktan Derleme</h4>
+            <h2>Yol Ağı Eki &amp; Kaynaktan Derleme</h2>
             <p>
               Dünya yol ağı (~1,09 GB) GitHub dosya sınırı nedeniyle uygulama içinden tek tıkla indirilir.
               Kaynaktan derlemek için:
@@ -84,7 +98,7 @@ cargo run --release -p seismira-app</code></pre>
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <img src="logo.webp" width="24" height="24" alt="" class="footer-logo" />
         <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
       </div>
       <div>

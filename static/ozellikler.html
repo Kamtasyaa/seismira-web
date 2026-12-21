@@ -5,6 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Seismira — Özellikler ve Ekran Görüntüleri</title>
+  <!-- Arama sonuçlarında görünen açıklama ve sayfanın asıl adresi -->
+  <meta name="description" content="Seismira'nın bilimsel özellikleri: NGA-West2 yer hareketi modelleri, JMA Shindo, bina hasarı, sıvılaşma, heyelan, tsunami ve TBDY-2018 araçları, ekran görüntüleriyle." />
+  <link rel="canonical" href="https://kamtasyaa.github.io/seismira-web/ozellikler.html" />
+  <!-- Bağlantı paylaşılınca çıkan önizleme (WhatsApp, X, Discord...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Seismira" />
+  <meta property="og:title" content="Seismira — Özellikler ve Ekran Görüntüleri" />
+  <meta property="og:description" content="Seismira'nın bilimsel özellikleri: NGA-West2 yer hareketi modelleri, JMA Shindo, bina hasarı, sıvılaşma, heyelan, tsunami ve TBDY-2018 araçları, ekran görüntüleriyle." />
+  <meta property="og:url" content="https://kamtasyaa.github.io/seismira-web/ozellikler.html" />
+  <meta property="og:image" content="https://kamtasyaa.github.io/seismira-web/images/paylasim.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="623" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Tarayıcı sekmesinde görünen küçük site ikonu -->
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
   <!-- Ortak tasarım dosyası -->
@@ -16,7 +30,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <img src="logo.jpeg" alt="Seismira logosu" class="brand-logo" />
+        <img src="logo.webp" width="34" height="34" alt="Seismira logosu" class="brand-logo" />
         <span class="brand-text">Seismira</span>
         <span class="badge" id="nav-version">v0.1.11</span>
       </a>
@@ -119,7 +133,10 @@
 
         <div class="gallery-grid">
           <figure class="gallery-item">
-            <img src="images/kahramanmaras.png" alt="2023 Kahramanmaraş Mw 7,8 ekran görüntüsü" />
+            <img src="images/kahramanmaras-1280.webp"
+              srcset="images/kahramanmaras-640.webp 640w, images/kahramanmaras-1280.webp 1280w"
+              sizes="(max-width: 760px) calc(100vw - 42px), 550px" width="1280" height="664" loading="lazy"
+              alt="2023 Kahramanmaraş Mw 7,8 ekran görüntüsü" />
             <figcaption>
               <strong>2023 Kahramanmaraş (Mw 7,8):</strong> Shindo kutuları, il vurgusu, heyelan karesi ve bildirim
               akışı.
@@ -127,7 +144,10 @@
           </figure>
 
           <figure class="gallery-item">
-            <img src="images/tohoku-tsunami.png" alt="2011 Tohoku Mw 9,1 tsunami ekran görüntüsü" />
+            <img src="images/tohoku-tsunami-1280.webp"
+              srcset="images/tohoku-tsunami-640.webp 640w, images/tohoku-tsunami-1280.webp 1280w"
+              sizes="(max-width: 760px) calc(100vw - 42px), 550px" width="1280" height="664" loading="lazy"
+              alt="2011 Tohoku Mw 9,1 tsunami ekran görüntüsü" />
             <figcaption>
               <strong>2011 Tōhoku (Mw 9,1):</strong> JMA kategorileriyle renklenen kıyı şeridi ve tsunami varış
               bildirimleri.
@@ -142,7 +162,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="logo.jpeg" alt="" class="footer-logo" />
+        <img src="logo.webp" width="24" height="24" alt="" class="footer-logo" />
         <span><strong>Seismira</strong> · Eğitim ve farkındalık amaçlı deprem simülatörü · GPL-3.0-or-later</span>
       </div>
       <div>
