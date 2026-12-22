@@ -31,7 +31,7 @@ SCENARIOS_FILE = WEB_DIR / "veri" / "scenarios.json"
 
 # Uygulamanın güncel sürümü. Yeni sürüm çıkınca yalnızca burası değişir;
 # indirme bağlantıları ve sayfalardaki sürüm yazısı buradan üretilir.
-SURUM = "0.1.11"
+SURUM = "0.2.0"
 
 # İndirme kartları: (platform adı, dosya adının sonu, kurulum notu)
 PLATFORMLAR = [
@@ -74,7 +74,7 @@ def build_downloads() -> list[dict]:
             {
                 "platform": platform,
                 "file": file_name,
-                "size": "~760 MB",
+                "size": "~880 MB",
                 "note": note,
                 "url": f"https://github.com/Kamtasyaa/seismira/releases/download/v{SURUM}/{file_name}",
             }
