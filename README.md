@@ -22,7 +22,7 @@ Tarayıcıda `http://127.0.0.1:8080` adresini açın. Farklı port için: `PORT=
 - `.github/workflows/pages.yml`: `main` dalına her gönderimde siteyi yayınlar.
 - `veri/scenarios.json`: 12 hazır deprem senaryosu (uygulamanın `data/scenarios/scenarios.json` dosyasının kopyası).
 - `static/index.html`: Ana sayfa (tanıtım, uygulama görüntüsü, diğer sayfalara geçiş kartları).
-- `static/hakkinda.html`: Proje amacı, eğitim uyarısı ve teknik mimari özeti (`/hakkında.html` adresinden de açılır).
+- `static/hakkinda.html`: Proje amacı, ilkeleri ve eğitim uyarısı (`/hakkında.html` adresinden de açılır).
 - `static/ozellikler.html`: Bilimsel özellik kartları ve uygulamadan ekran görüntüleri (`/özellikler.html` adresinden de açılır).
 - `static/senaryolar.html`: `/api/scenarios` ucundan gelen 12 senaryoluk tablo.
 - `static/indir.html`: `/api/info` ucundan gelen indirme kartları ve kurulum notları.

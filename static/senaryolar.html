@@ -52,9 +52,8 @@
         <div class="pill">Gerçek Depremlerle Doğrulama</div>
         <h1>12 Hazır Doğrulama Senaryosu</h1>
         <p class="lead">
-          Bu tablodaki satırlar HTML içine elle yazılmamıştır; Python'ın ürettiği
-          <code>api/scenarios</code> adresinden, sitenin <code>veri/scenarios.json</code>
-          dosyası (uygulamanın kendi senaryo dosyasının kopyası) okunarak doldurulur.
+          Uygulamada hazır gelen 12 gerçek deprem; simülasyon sonuçları bu depremlerin gözlemleriyle
+          karşılaştırılır. Büyüklük, derinlik ve kodlar USGS deprem kataloğundan alınmıştır.
         </p>
       </div>
     </section>
@@ -74,7 +73,7 @@
                 <th>USGS Kodu</th>
               </tr>
             </thead>
-            <!-- Bu tbody başlangıçta "Yükleniyor" yazar; app.js sunucudan veriyi alıp satırları buraya ekler -->
+            <!-- Bu tbody başlangıçta "Yükleniyor" yazar; app.js satırları buraya ekler -->
             <tbody id="scenarios-tbody">
               <tr>
                 <td colspan="6" class="empty-cell">Senaryolar yükleniyor...</td>
@@ -101,7 +100,7 @@
     </div>
   </footer>
 
-  <!-- Ortak JavaScript: Sayfa açıldığında /api/scenarios verisini çekip tabloyu doldurur -->
+  <!-- Ortak JavaScript: Sayfa açıldığında tabloyu doldurur -->
   <script src="app.js"></script>
 </body>
 

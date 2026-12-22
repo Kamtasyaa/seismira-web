@@ -2,7 +2,7 @@
  * Seismira Web Sitesi — Ortak JavaScript Dosyası
  * ----------------------------------------------
  * Bu dosya tüm HTML sayfalarında ortak çalışır.
- * iki adresten JSON verisi alır (yerelde server.py, yayında hazır dosya):
+ * İki adresten JSON verisi alır (yerelde server.py, yayında hazır dosya):
  *   1) /api/info      -> Uygulamanın sürüm numarası ve indirme linkleri
  *   2) /api/scenarios -> 12 hazır deprem senaryosu listesi
  *
@@ -16,6 +16,11 @@ const SETTING_LABELS = {
   interface: "Dalma-Batma Arayüzü",
   intraslab: "Levha İçi",
 };
+
+/** Sayıyı Türkçe ondalık virgülle yazar (ör. 7.8 -> "7,8"). */
+function formatNumber(value, digits) {
+  return value.toLocaleString("tr-TR", { minimumFractionDigits: digits });
+}
 
 /**
  * Sunucudan sürüm numarasını ve indirme linklerini alır.
@@ -81,7 +86,7 @@ async function loadScenarios() {
   const response = await fetch("api/scenarios");
   if (!response.ok) {
     tbody.innerHTML =
-      '<tr><td colspan="6" class="empty-cell">Senaryo verileri şu anda sunucudan okunamadı.</td></tr>';
+      '<tr><td colspan="6" class="empty-cell">Senaryo verileri şu anda yüklenemedi.</td></tr>';
     return;
   }
 
@@ -99,8 +104,8 @@ async function loadScenarios() {
       <tr>
         <td><strong>${s.title}</strong></td>
         <td>${s.region}</td>
-        <td><span class="mw-badge">${s.mw.toFixed(1)}</span></td>
-        <td>${s.depth_km} km</td>
+        <td><span class="mw-badge">${formatNumber(s.mw, 1)}</span></td>
+        <td>${formatNumber(s.depth_km, 0)} km</td>
         <td>${settingText}</td>
         <td><code>${s.usgs_id}</code></td>
       </tr>

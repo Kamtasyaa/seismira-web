@@ -4,16 +4,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seismira — Hakkında &amp; Teknik Mimari</title>
+  <title>Seismira — Hakkında</title>
   <!-- Arama sonuçlarında görünen açıklama ve sayfanın asıl adresi -->
-  <meta name="description" content="Seismira'nın amacı, eğitim uyarısı ve açık kaynak lisansı ile bu web sitesinin sade teknik mimarisi: Python, HTML, CSS, JavaScript ve GitHub Pages." />
+  <meta name="description" content="Seismira'nın amacı ve ilkeleri: depremin fiziğini görünür kılan, internetsiz çalışan, açık kaynak (GPL-3.0) eğitim simülatörü. Gerçek zamanlı afet bildirimi değildir." />
   <link rel="canonical" href="https://kamtasyaa.github.io/seismira-web/hakkinda.html" />
   <!-- Bağlantı paylaşılınca çıkan önizleme (WhatsApp, X, Discord...) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:site_name" content="Seismira" />
-  <meta property="og:title" content="Seismira — Hakkında &amp; Teknik Mimari" />
-  <meta property="og:description" content="Seismira'nın amacı, eğitim uyarısı ve açık kaynak lisansı ile bu web sitesinin sade teknik mimarisi: Python, HTML, CSS, JavaScript ve GitHub Pages." />
+  <meta property="og:title" content="Seismira — Hakkında" />
+  <meta property="og:description" content="Seismira'nın amacı ve ilkeleri: depremin fiziğini görünür kılan, internetsiz çalışan, açık kaynak (GPL-3.0) eğitim simülatörü. Gerçek zamanlı afet bildirimi değildir." />
   <meta property="og:url" content="https://kamtasyaa.github.io/seismira-web/hakkinda.html" />
   <meta property="og:image" content="https://kamtasyaa.github.io/seismira-web/images/paylasim.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -83,7 +83,7 @@
             <div class="card-tag">Tamamen Çevrimdışı</div>
             <h3>Hesap, Sunucu ve Takip Yok</h3>
             <p>
-              Temel dünya haritası, zemin ve nüfus verileri uygulama paketiyle birlikte gelir.
+              Temel dünya haritası, zemin ve şehir verileri uygulama paketiyle birlikte gelir.
               Kurulumdan sonra internet olmadan da tüm simülasyonlar çalışır.
             </p>
           </article>
@@ -96,107 +96,6 @@
               Gerçek depremlerde yalnızca AFAD, Kandilli (KOERI), JMA ve USGS gibi resmi kurumları takip edin.
             </p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Teknik Mimari Bölümü: Web sitesinin neden bu şekilde kurulduğunu açıklar -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <h2>Neyi Neden Kullandık? (Teknik Mimari Özeti)</h2>
-          <p>Kolayca okunup anlatılabilen, internette yayında duran en sade web mimarisi.</p>
-        </div>
-
-        <div class="arch-grid">
-          <article class="card">
-            <div class="card-tag">Backend · server.py</div>
-            <h3>Python Standart Kütüphanesi (<code>http.server</code>)</h3>
-            <p>
-              <strong>Neden?</strong> Flask veya Django gibi harici kütüphane kurmadan (<code>pip</code> yok),
-              tek bir dosyada HTTP sunucusu kurmak için. Yerelde <code>ThreadingHTTPServer</code> ayrı HTML sayfalarını ve
-              <code>/api/info</code> ile <code>/api/scenarios</code> JSON uçlarını sunar.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-tag">Frontend · Çok Sayfalı HTML</div>
-            <h3>Saf HTML5 + CSS3 + Vanilla JavaScript</h3>
-            <p>
-              <strong>Neden?</strong> React veya Webpack gibi karmaşık derleme araçları olmadan doğrudan tarayıcıda
-              çalışır. Her konu ayrı <code>.html</code> dosyasındadır; ortak <code>app.js</code> yalnızca gerekli
-              kutuları doldurur.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-tag">Veri · JSON API</div>
-            <h3>Tablolar Elle Yazılmaz</h3>
-            <p>
-              <strong>Neden?</strong> Senaryo tablosu ve indirme kartları HTML'e elle yazılmaz: Python
-              <code>scenarios.json</code> dosyasını okuyup JSON üretir, <code>app.js</code> tabloyu bundan
-              üretir. Yeni senaryo eklemek için yalnızca JSON dosyası değişir.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-tag">Yayın · GitHub Pages</div>
-            <h3>Alan Adı ve HTTPS</h3>
-            <p>
-              <strong>Neden?</strong> Ücretsizdir, sunucu bakımı istemez ve HTTPS hazır gelir. Pages Python
-              çalıştırmadığı için her gönderimde GitHub Actions, <code>yayinla.py</code> ile iki JSON dosyasını
-              hazır olarak üretip siteyi yayınlar.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sayfa Haritası: HTML'i yeni öğrenen birinin yapıyı kolayca açıklaması için özet tablo -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Web Sitesindeki Sayfalar</h2>
-          <p>Her sayfa <code>static/</code> klasöründe tek bir amaca odaklanan sade bir HTML dosyasıdır.</p>
-        </div>
-
-        <div class="table-card">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Dosya / Adres</th>
-                <th>Sayfa Başlığı</th>
-                <th>Ne İşe Yarar?</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><code>/index.html</code></td>
-                <td>Ana Sayfa</td>
-                <td>Kısa tanıtım, uygulama görüntüsü ve diğer sayfalara geçiş kartları.</td>
-              </tr>
-              <tr>
-                <td><code>/hakkinda.html</code></td>
-                <td>Hakkında</td>
-                <td>Proje amacı, eğitim uyarısı ve web sitesinin teknik mimari özeti.</td>
-              </tr>
-              <tr>
-                <td><code>/ozellikler.html</code></td>
-                <td>Özellikler</td>
-                <td>6 bilimsel model kartı ve uygulamadan gerçek ekran görüntüleri.</td>
-              </tr>
-              <tr>
-                <td><code>/senaryolar.html</code></td>
-                <td>Senaryolar</td>
-                <td><code>/api/scenarios</code> üzerinden gelen 12 hazır doğrulama depremi tablosu.</td>
-              </tr>
-              <tr>
-                <td><code>/indir.html</code></td>
-                <td>İndir</td>
-                <td><code>/api/info</code> ile listelenen indirme paketleri ve kurulum notları.</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
       </div>
     </section>

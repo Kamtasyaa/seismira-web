@@ -37,7 +37,7 @@ SURUM = "0.1.11"
 PLATFORMLAR = [
     ("Windows (64-bit)", "windows-x86_64.zip", "İmzasız derleme: Ek bilgi → Yine de çalıştır"),
     ("Linux (x86_64)", "linux-x86_64.tar.gz", "Arşivi açıp ./seismira ile çalıştırın"),
-    ("macOS (Apple Silicon)", "macos-arm64.zip", "M1–M4 — Gizlilik ve Güvenlik → Yine de Aç"),
+    ("macOS (Apple Silicon)", "macos-arm64.zip", "M serisi Mac — Gizlilik ve Güvenlik → Yine de Aç"),
     ("macOS (Intel)", "macos-x86_64.zip", "x86_64 Mac — Gizlilik ve Güvenlik → Yine de Aç"),
 ]
 
